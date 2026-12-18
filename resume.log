@@ -1,4 +1,4 @@
-This is LuaHBTeX, Version 1.17.0 (TeX Live 2023/Debian)  (format=lualatex 2026.2.12)  27 JUL 2026 14:44
+This is LuaHBTeX, Version 1.17.0 (TeX Live 2023/Debian)  (format=lualatex 2026.2.12)  3 AUG 2026 10:53
  restricted system commands enabled.
 **resume.tex
 (./resume.tex
@@ -1047,21 +1047,21 @@ Overfull \hbox (74.80795pt too wide) in alignment at lines 9--31
 LaTeX Font Info:    Font shape `TU/SourceSansPro(2)/m/sl' in size <9> not avail
 able
 (Font)              Font shape `TU/SourceSansPro(2)/m/it' tried instead on inpu
-t line 23.
+t line 19.
 LaTeX Font Info:    Font shape `TU/SourceSansPro(2)/m/it' will be
-(Font)              scaled to size 9.0pt on input line 23.
+(Font)              scaled to size 9.0pt on input line 19.
 LaTeX Font Info:    Font shape `TU/SourceSansPro(1)/m/n' will be
-(Font)              scaled to size 8.0pt on input line 23.
+(Font)              scaled to size 8.0pt on input line 19.
 LaTeX Font Info:    Font shape `TU/SourceSansPro(1)/m/sc' will be
-(Font)              scaled to size 8.0pt on input line 23.
+(Font)              scaled to size 8.0pt on input line 19.
 LaTeX Font Info:    Font shape `TU/SourceSansPro(2)/m/n' will be
-(Font)              scaled to size 8.0pt on input line 23.
+(Font)              scaled to size 8.0pt on input line 19.
 LaTeX Font Info:    Font shape `TU/SourceSansPro(2)/m/sl' in size <8> not avail
 able
 (Font)              Font shape `TU/SourceSansPro(2)/m/it' tried instead on inpu
-t line 23.
+t line 19.
 LaTeX Font Info:    Font shape `TU/SourceSansPro(2)/m/it' will be
-(Font)              scaled to size 8.0pt on input line 23.
+(Font)              scaled to size 8.0pt on input line 19.
  [1
 
 {/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}]) (./resume/education.tex) 
@@ -1079,15 +1079,15 @@ L3 programming layer <2024-01-22>
 
 Here is how much of LuaTeX's memory you used:
  36080 strings out of 476553
- 195460,1977958 words of node,token memory allocated
+ 195466,1977958 words of node,token memory allocated
  641 words of node memory still in use:
    6 hlist, 2 vlist, 2 rule, 2 glue, 4 kern, 1 glyph, 7 attribute, 82 glue_spec,
  7 attribute_list, 2 write nodes
-   avail lists: 1:2,2:1523,3:570,4:434,5:2397,6:214,7:16286,8:1,9:1263,10:18,11:
-1412
+   avail lists: 1:2,2:1507,3:562,4:428,5:2678,6:211,7:17894,8:1,9:1267,10:18,11:
+1591
  57305 multiletter control sequences out of 65536+600000
- 115 fonts using 31301567 bytes
- 116i,11n,126p,563b,1110s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 115 fonts using 31301527 bytes
+ 116i,11n,126p,1157b,1110s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/share/texlive/texmf-dist/fonts/opentype/adobe/sourcesanspro/SourceSansPro-
 LightIt.otf></usr/share/texlive/texmf-dist/fonts/opentype/adobe/sourcesanspro/So
 urceSansPro-Light.otf></usr/share/texlive/texmf-dist/fonts/opentype/adobe/source
@@ -1099,7 +1099,7 @@ texlive/texmf-dist/fonts/opentype/google/roboto/Roboto-Italic.otf></usr/share/te
 xlive/texmf-dist/fonts/opentype/adobe/sourcesanspro/SourceSansPro-Regular.otf></
 usr/share/texlive/texmf-dist/fonts/opentype/google/roboto/Roboto-Bold.otf></usr/
 share/texlive/texmf-dist/fonts/opentype/google/roboto/Roboto-Light.otf>
-Output written on resume.pdf (2 pages, 46780 bytes).
+Output written on resume.pdf (2 pages, 47822 bytes).
 
 PDF statistics: 105 PDF objects out of 1000 (max. 8388607)
  70 compressed objects within 1 object stream
